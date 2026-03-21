@@ -33,6 +33,11 @@ class StatementsTable
                     ->formatStateUsing(fn ($record) => 'T' . $record->period_month . '/' . $record->period_year)
                     ->sortable(),
 
+                TextColumn::make('trips_count')
+                    ->label('Số chuyến')
+                    ->counts('trips')
+                    ->sortable(),
+
                 TextColumn::make('total_km')
                     ->label('Tổng KM')
                     ->numeric(2)

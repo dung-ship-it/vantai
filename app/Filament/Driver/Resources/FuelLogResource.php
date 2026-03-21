@@ -8,7 +8,7 @@ use App\Filament\Driver\Resources\FuelLogResource\Pages\ViewFuelLog;
 use App\Models\FuelLog;
 use Filament\Forms\Components\DatePicker;
 use Filament\Forms\Components\FileUpload;
-use Filament\Forms\Components\Section;
+use Filament\Schemas\Components\Section;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Resources\Resource;

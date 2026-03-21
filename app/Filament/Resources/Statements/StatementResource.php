@@ -6,6 +6,7 @@ use App\Filament\Resources\Statements\Pages\CreateStatement;
 use App\Filament\Resources\Statements\Pages\EditStatement;
 use App\Filament\Resources\Statements\Pages\ListStatements;
 use App\Filament\Resources\Statements\Pages\ViewStatement;
+use App\Filament\Resources\Statements\RelationManagers\TripsRelationManager;
 use App\Filament\Resources\Statements\Schemas\StatementForm;
 use App\Filament\Resources\Statements\Schemas\StatementInfolist;
 use App\Filament\Resources\Statements\Tables\StatementsTable;
@@ -47,6 +48,13 @@ class StatementResource extends Resource
             'create' => CreateStatement::route('/create'),
             'view'   => ViewStatement::route('/{record}'),
             'edit'   => EditStatement::route('/{record}/edit'),
+        ];
+    }
+
+    public static function getRelationManagers(): array
+    {
+        return [
+            TripsRelationManager::class,
         ];
     }
 }
