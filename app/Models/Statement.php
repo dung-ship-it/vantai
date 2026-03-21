@@ -38,6 +38,11 @@ class Statement extends Model
         return $this->belongsTo(User::class, 'created_by');
     }
 
+    public function confirmedBy()
+    {
+        return $this->belongsTo(User::class, 'confirmed_by');
+    }
+
     public function lockedBy()
     {
         return $this->belongsTo(User::class, 'locked_by');

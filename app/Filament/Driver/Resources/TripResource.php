@@ -8,7 +8,7 @@ use App\Filament\Driver\Resources\TripResource\Pages\ListTrips;
 use App\Filament\Driver\Resources\TripResource\Pages\ViewTrip;
 use App\Models\Trip;
 use Filament\Forms\Components\DatePicker;
-use Filament\Forms\Components\Section;
+use Filament\Schemas\Components\Section;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
